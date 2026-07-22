@@ -23,27 +23,5 @@
     .toolbar {
       margin-bottom: 0.7em;
     }
-
-    // mimic the meeting page
-    .event-details {
-      background: white;
-      border: 1px solid #e6e6e8;
-      border-radius: 4px;
-      padding: 16px 20px 16px 0;
-    }
-
-    .event-details-row {
-      display: grid;
-      grid-template-columns: 110px 1fr;
-      align-items: start;
-    }
-
-    .event-details-label {
-      text-align: right;
-      padding: 11px 16px 0 0;
-      font-weight: bold;
-      color: #444;
-      white-space: nowrap;
-    }
   }
 }
