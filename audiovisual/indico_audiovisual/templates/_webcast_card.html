@@ -8,7 +8,7 @@
             <circle cx="12" cy="12" r="3.3" fill="currentColor"/>
         </svg>
     {% endset %}
-    <div class="av-webcast-card"
+    <div class="ui segment av-webcast-card"
          data-state="{{ initial_state }}"
          {% if planned_start_dt %}data-planned-start-dt="{{ planned_start_dt.isoformat() }}"{% endif %}
          {% if tzinfo %}data-tz="{{ tzinfo.zone }}"{% endif %}
@@ -32,9 +32,9 @@
                 <div class="av-wc-body">
                     <div class="av-wc-title">{% trans %}There is a live webcast for this event{% endtrans %}</div>
                 </div>
-                <div class="av-wc-action toolbar">
-                    <a class="i-button i-button-small highlight" href="{{ watch_url }}">
-                        <strong>{% trans %}Watch{% endtrans %}</strong>
+                <div class="av-wc-action">
+                    <a class="ui small primary button" href="{{ watch_url }}">
+                        {% trans %}Watch{% endtrans %}
                     </a>
                 </div>
             </div>
@@ -57,8 +57,8 @@
                         </div>
                     {% endif %}
                 </div>
-                <div class="av-wc-action toolbar">
-                    <a class="i-button i-button-small" href="{{ watch_url }}">
+                <div class="av-wc-action">
+                    <a class="ui small button" href="{{ watch_url }}">
                         {% trans %}Watch{% endtrans %}
                     </a>
                 </div>
@@ -77,9 +77,9 @@
                         <span class="js-sub-text"></span>
                     </div>
                 </div>
-                <div class="av-wc-action toolbar">
-                    <a class="i-button i-button-small highlight" href="{{ watch_url }}">
-                        <strong>{% trans %}Watch now{% endtrans %}</strong>
+                <div class="av-wc-action">
+                    <a class="ui small primary button" href="{{ watch_url }}">
+                        {% trans %}Watch now{% endtrans %}
                     </a>
                 </div>
             </div>
@@ -100,9 +100,9 @@
                     </div>
                 </div>
                 {% if recording_url %}
-                    <div class="av-wc-action toolbar">
-                        <a class="i-button i-button-small highlight" href="{{ recording_url }}">
-                            <strong>{% trans %}Watch now{% endtrans %}</strong>
+                    <div class="av-wc-action">
+                        <a class="ui small primary button" href="{{ recording_url }}">
+                            {% trans %}Watch now{% endtrans %}
                         </a>
                     </div>
                 {% endif %}

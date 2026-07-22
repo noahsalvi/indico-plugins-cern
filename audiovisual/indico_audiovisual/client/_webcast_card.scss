@@ -18,13 +18,16 @@
   }
 }
 
-.av-webcast-card {
+.av-webcast-row {
+  margin-bottom: 0.5em;
+}
+
+.av-webcast-card.ui.segment {
   display: flex;
   flex-direction: column;
-  background: $light-gray;
-  border: 1px solid $pastel-gray;
-  border-radius: 2px;
-  box-shadow: 0 2px 1px -1px $pastel-gray;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
 
   // only the variant matching the card's current state is shown
   [data-for-state] {
@@ -153,6 +156,10 @@
   .av-wc-action {
     flex: none;
     margin-left: 6px;
+
+    .ui.button {
+      margin: 0;
+    }
   }
 }
 

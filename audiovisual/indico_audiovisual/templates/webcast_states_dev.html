@@ -10,19 +10,16 @@
     <section class="av-dev-specimen" {% if state %}data-specimen-state="{{ state }}"{% endif %}>
         <h3>{{ caption }}</h3>
         <div class="event-details">
-            <div class="event-details-row">
-                <div class="event-details-label align-top">Webcast</div>
-                <div class="event-details-content">
-                    {{ webcast_card('#',
-                                    planned_start_dt=planned_start_dt,
-                                    tzinfo=tzinfo,
-                                    is_recording_planned=is_recording_planned,
-                                    state_url=state_url,
-                                    recording_url=recording_url,
-                                    recording_thumbnail_url=(recording_url ~ '/files/frame-1.jpg'
-                                                             if recording_url else none),
-                                    inner_recording_count=inner_recording_count) }}
-                </div>
+            <div class="av-webcast-row">
+                {{ webcast_card('#',
+                                planned_start_dt=planned_start_dt,
+                                tzinfo=tzinfo,
+                                is_recording_planned=is_recording_planned,
+                                state_url=state_url,
+                                recording_url=recording_url,
+                                recording_thumbnail_url=(recording_url ~ '/files/frame-1.jpg'
+                                                         if recording_url else none),
+                                inner_recording_count=inner_recording_count) }}
             </div>
         </div>
     </section>
@@ -53,14 +50,11 @@
                 </div>
             </div>
             <div class="event-details">
-                <div class="event-details-row">
-                    <div class="event-details-label align-top">Webcast</div>
-                    <div class="event-details-content">
-                        {{ webcast_card('#',
-                                        planned_start_dt=planned_start_dt,
-                                        tzinfo=tzinfo,
-                                        is_recording_planned=true) }}
-                    </div>
+                <div class="av-webcast-row">
+                    {{ webcast_card('#',
+                                    planned_start_dt=planned_start_dt,
+                                    tzinfo=tzinfo,
+                                    is_recording_planned=true) }}
                 </div>
             </div>
         </section>

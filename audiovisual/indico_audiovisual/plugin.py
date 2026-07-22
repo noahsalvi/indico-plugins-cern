@@ -147,7 +147,7 @@ class AVRequestsPlugin(IndicoPlugin):
         self.connect(signals.menu.items, self._extend_top_menu, sender='top-menu')
         self.connect(signals.users.merged, self._merge_users)
         self.connect(signals.core.get_placeholders, self._get_placeholders, sender='agreement-email')
-        self.template_hook('event-header', self._inject_event_header)
+        self.template_hook('event-header', self._inject_event_header, priority=60)
         self.template_hook('conference-header-subtitle', self._inject_conference_header_subtitle)
         HTTPAPIHook.register(AVExportHook)
         HTTPAPIHook.register(RecordingLinkAPI)
